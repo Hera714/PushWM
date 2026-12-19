@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="600" viewBox="0 0 1140 600">
+<title>PushWM 相对配对对照的成功率变化</title>
+<rect width="1140" height="600" rx="14" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#16283b">
+<text x="28" y="43" font-size="26" font-weight="700" text-anchor="start" fill="#16283b">PushWM 的联合成功率改变了多少？</text>
+<text x="28" y="73" font-size="17" font-weight="400" text-anchor="start" fill="#16283b">单位为百分点。圆点标注配对差值，横线表示按任务来源重采样的 95% 区间。</text>
+<rect x="16" y="129" width="1108" height="52" fill="#eef3f8" rx="6"/>
+<text x="30" y="153" font-size="17" font-weight="600" text-anchor="start" fill="#16283b">冻结 PushWM 对 DINO-WM</text>
+<text x="30" y="173" font-size="14" font-weight="400" text-anchor="start" fill="#536477">PushWM − R</text>
+<text x="30" y="208" font-size="17" font-weight="600" text-anchor="start" fill="#16283b">三次训练均值对 DINO-WM</text>
+<text x="30" y="228" font-size="14" font-weight="400" text-anchor="start" fill="#536477">PushWM − R</text>
+<rect x="16" y="239" width="1108" height="52" fill="#eef3f8" rx="6"/>
+<text x="30" y="263" font-size="17" font-weight="600" text-anchor="start" fill="#16283b">加入视觉候选</text>
+<text x="30" y="283" font-size="14" font-weight="400" text-anchor="start" fill="#536477">PushWM − NoV</text>
+<text x="30" y="318" font-size="17" font-weight="600" text-anchor="start" fill="#16283b">调整规划时域</text>
+<text x="30" y="338" font-size="14" font-weight="400" text-anchor="start" fill="#536477">PushWM − Rolling</text>
+<rect x="16" y="349" width="1108" height="52" fill="#eef3f8" rx="6"/>
+<text x="30" y="373" font-size="17" font-weight="600" text-anchor="start" fill="#16283b">加入接触监督</text>
+<text x="30" y="393" font-size="14" font-weight="400" text-anchor="start" fill="#536477">PushWM − AP15</text>
+<text x="30" y="428" font-size="17" font-weight="600" text-anchor="start" fill="#16283b">额外加入首触点</text>
+<text x="30" y="448" font-size="14" font-weight="400" text-anchor="start" fill="#536477">PushWM − Event</text>
+<rect x="16" y="459" width="1108" height="52" fill="#eef3f8" rx="6"/>
+<text x="30" y="483" font-size="17" font-weight="600" text-anchor="start" fill="#16283b">额外加入接触事件</text>
+<text x="30" y="503" font-size="14" font-weight="400" text-anchor="start" fill="#536477">PushWM − Point</text>
+<text x="318" y="113" font-size="19" font-weight="700" text-anchor="start" fill="#006f6c">500 个新初态</text>
+<path d="M318.0 128V513" stroke="#d3dde8" stroke-width="1.4"/>
+<text x="318.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">−5</text>
+<path d="M391.0 128V513" stroke="#687b8e" stroke-width="1.4"/>
+<text x="391.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">0</text>
+<path d="M464.0 128V513" stroke="#d3dde8" stroke-width="1.4"/>
+<text x="464.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">5</text>
+<path d="M537.0 128V513" stroke="#d3dde8" stroke-width="1.4"/>
+<text x="537.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">10</text>
+<path d="M610.0 128V513" stroke="#d3dde8" stroke-width="1.4"/>
+<text x="610.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">15</text>
+<path d="M511.6689999999996 155H584.693333333333M511.6689999999996 149v12M584.693333333333 149v12" stroke="#006f6c" stroke-width="2.6"/>
+<circle cx="546.7333333333333" cy="155" r="6.2" stroke="white" stroke-width="1.7" fill="#006f6c"/>
+<text x="687" y="161" font-size="17" font-weight="700" text-anchor="end" fill="#006f6c">+10.67</text>
+<path d="M517.8577777777778 210H585.6666666666667M517.8577777777778 204v12M585.6666666666667 204v12" stroke="#006f6c" stroke-width="2.6"/>
+<circle cx="550.6266666666667" cy="210" r="6.2" stroke="white" stroke-width="1.7" fill="#006f6c"/>
+<text x="687" y="216" font-size="17" font-weight="700" text-anchor="end" fill="#006f6c">+10.93</text>
+<path d="M474.70666666666665 265H524.6711111111113M474.70666666666665 259v12M524.6711111111113 259v12" stroke="#006f6c" stroke-width="2.6"/>
+<circle cx="499.3644444444445" cy="265" r="6.2" stroke="white" stroke-width="1.7" fill="#006f6c"/>
+<text x="687" y="271" font-size="17" font-weight="700" text-anchor="end" fill="#006f6c">+7.42</text>
+<path d="M406.5733333333335 320H432.2044444444444M406.5733333333335 314v12M432.2044444444444 314v12" stroke="#006f6c" stroke-width="2.6"/>
+<circle cx="419.2266666666667" cy="320" r="6.2" stroke="white" stroke-width="1.7" fill="#006f6c"/>
+<text x="687" y="326" font-size="17" font-weight="700" text-anchor="end" fill="#006f6c">+1.93</text>
+<path d="M390.67555555555555 375H404.62666666666667M390.67555555555555 369v12M404.62666666666667 369v12" stroke="#006f6c" stroke-width="2.6"/>
+<circle cx="397.4888888888889" cy="375" r="6.2" stroke="white" stroke-width="1.7" fill="#006f6c"/>
+<text x="687" y="381" font-size="17" font-weight="700" text-anchor="end" fill="#006f6c">+0.44</text>
+<path d="M387.7555555555556 430H399.4355555555557M387.7555555555556 424v12M399.4355555555557 424v12" stroke="#006f6c" stroke-width="2.6"/>
+<circle cx="393.59555555555556" cy="430" r="6.2" stroke="white" stroke-width="1.7" fill="#006f6c"/>
+<text x="687" y="436" font-size="17" font-weight="700" text-anchor="end" fill="#006f6c">+0.18</text>
+<path d="M391.0000000000001 485H403.9777777777778M391.0000000000001 479v12M403.9777777777778 479v12" stroke="#006f6c" stroke-width="2.6"/>
+<circle cx="397.4888888888889" cy="485" r="6.2" stroke="white" stroke-width="1.7" fill="#006f6c"/>
+<text x="687" y="491" font-size="17" font-weight="700" text-anchor="end" fill="#006f6c">+0.44</text>
+<text x="749" y="113" font-size="19" font-weight="700" text-anchor="start" fill="#3758a3">50 个验证窗口</text>
+<path d="M749.0 128V513" stroke="#d3dde8" stroke-width="1.4"/>
+<text x="749.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">−5</text>
+<path d="M822.0 128V513" stroke="#687b8e" stroke-width="1.4"/>
+<text x="822.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">0</text>
+<path d="M895.0 128V513" stroke="#d3dde8" stroke-width="1.4"/>
+<text x="895.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">5</text>
+<path d="M968.0 128V513" stroke="#d3dde8" stroke-width="1.4"/>
+<text x="968.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">10</text>
+<path d="M1041.0 128V513" stroke="#d3dde8" stroke-width="1.4"/>
+<text x="1041.0" y="535" font-size="15" font-weight="400" text-anchor="middle" fill="#16283b">15</text>
+<path d="M754.0873643410852 155H1023.7886178861786M754.0873643410852 149v12M1023.7886178861786 149v12" stroke="#3758a3" stroke-width="2.6"/>
+<circle cx="890.1333333333333" cy="155" r="6.2" stroke="white" stroke-width="1.7" fill="#3758a3"/>
+<text x="1118" y="161" font-size="17" font-weight="700" text-anchor="end" fill="#3758a3">+4.67</text>
+<path d="M784.1452718676121 210H1000.7755102040815M784.1452718676121 204v12M1000.7755102040815 204v12" stroke="#3758a3" stroke-width="2.6"/>
+<circle cx="893.3777777777777" cy="210" r="6.2" stroke="white" stroke-width="1.7" fill="#3758a3"/>
+<text x="1118" y="216" font-size="17" font-weight="700" text-anchor="end" fill="#3758a3">+4.89</text>
+<path d="M836.1062801932368 265H991.9470899470899M836.1062801932368 259v12M991.9470899470899 259v12" stroke="#3758a3" stroke-width="2.6"/>
+<circle cx="906.3555555555556" cy="265" r="6.2" stroke="white" stroke-width="1.7" fill="#3758a3"/>
+<text x="1118" y="271" font-size="17" font-weight="700" text-anchor="end" fill="#3758a3">+5.78</text>
+<path d="M801.351966473243 320H918.0090702947846M801.351966473243 314v12M918.0090702947846 314v12" stroke="#3758a3" stroke-width="2.6"/>
+<circle cx="857.6888888888889" cy="320" r="6.2" stroke="white" stroke-width="1.7" fill="#3758a3"/>
+<text x="1118" y="326" font-size="17" font-weight="700" text-anchor="end" fill="#3758a3">+2.44</text>
+<path d="M812.8176100628932 375H866.869976359338M812.8176100628932 369v12M866.869976359338 369v12" stroke="#3758a3" stroke-width="2.6"/>
+<circle cx="841.4666666666667" cy="375" r="6.2" stroke="white" stroke-width="1.7" fill="#3758a3"/>
+<text x="1118" y="381" font-size="17" font-weight="700" text-anchor="end" fill="#3758a3">+1.33</text>
+<path d="M812.1658420944135 430H861.1570881226053M812.1658420944135 424v12M861.1570881226053 424v12" stroke="#3758a3" stroke-width="2.6"/>
+<circle cx="834.9777777777778" cy="430" r="6.2" stroke="white" stroke-width="1.7" fill="#3758a3"/>
+<text x="1118" y="436" font-size="17" font-weight="700" text-anchor="end" fill="#3758a3">+0.89</text>
+<path d="M811.645390070922 485H856.9891067538126M811.645390070922 479v12M856.9891067538126 479v12" stroke="#3758a3" stroke-width="2.6"/>
+<circle cx="834.9777777777778" cy="485" r="6.2" stroke="white" stroke-width="1.7" fill="#3758a3"/>
+<text x="1118" y="491" font-size="17" font-weight="700" text-anchor="end" fill="#3758a3">+0.89</text>
+<text x="28" y="578" font-size="16" font-weight="400" text-anchor="start" fill="#16283b">首行使用冻结权重，其余取三次训练均值。正值表示左侧方法成功率更高。区间跨零时，差异方向仍不确定。</text>
+</g></svg>

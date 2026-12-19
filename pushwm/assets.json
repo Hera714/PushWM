@@ -1,0 +1,175 @@
+{
+  "pushwm-s17.pt": {
+    "path": "checkpoints/17/C.pt",
+    "category": "main",
+    "size": 80521544,
+    "sha256": "396bee16d7f589e5896eac2b2909e4c1de478c90e3f49cd6dc55c8acdbad3cbb",
+    "source_sha256": "32e8c4b1280c69acb9024f9d252f2b176a3ae268ae344bcd5387b45a6d574822"
+  },
+  "proposal-s17.pt": {
+    "path": "checkpoints/17/prior.pt",
+    "category": "main",
+    "size": 775792,
+    "sha256": "4038c93b77d9d0d8e8fa8cda8a1294f2edccc1aca96f0dd589f06d7124df2fbd",
+    "source_sha256": "62b63317cb85e3ecd3927ad76e9544b39cb80236171f0a99e2d10b62bbff37f7"
+  },
+  "plain-s17.pt": {
+    "path": "checkpoints/17/A.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "eaa29b64e3716004f3d4b4bb2c377ccd54040b502dee75cdd0f47a5bd9a9f30b",
+    "source_sha256": "2c540148ef73d25f32d0f193e20464e53782d04d3daaf9b966eae63b4bee7289"
+  },
+  "event-s17.pt": {
+    "path": "checkpoints/17/E.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "002e00e40e228f545b437e400de0fcd8bbaaae92dd7c98af12519c6ab3a10341",
+    "source_sha256": "1732a5bee4d06fbda601ca2da1baf95108f7c2ba2c8a9b0a681618fd6257ce70"
+  },
+  "point-s17.pt": {
+    "path": "checkpoints/17/P.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "7046b2d5ee1bd11079ab9a5e437e42fbbfe012db528e6ceb45a034b2f854c9ca",
+    "source_sha256": "2ceeeb564f23e273c867358360b866bc10b8303031aed1bca3d7fde6c55dd40e"
+  },
+  "pushwm-s29.pt": {
+    "path": "checkpoints/29/C.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "2dd2869a5c322e00fac95ad0e4b71de82c66b59030863a102d3bade4cd6d8544",
+    "source_sha256": "1c5a2a8bc52d5aaa2e2bfac9939e50664b903efc20cb804aba9e4afead47b8de"
+  },
+  "proposal-s29.pt": {
+    "path": "checkpoints/29/prior.pt",
+    "category": "ablation",
+    "size": 775792,
+    "sha256": "a325715b637f66b4dd2f932c89b43e456bc85b809aa484a83bd78c03ea4c5418",
+    "source_sha256": "90708b808a86181853472b1b7b48e19a4a27235e5067e8c512e1ad5f5794ec35"
+  },
+  "plain-s29.pt": {
+    "path": "checkpoints/29/A.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "c5ce926d1b3fdf0a3d0a9d7a7ae42503b8d7b26b6ca035d002513aa5fc00469a",
+    "source_sha256": "482c3c3d1e38e3ca3668f57cbd9d0d41c2669c99b4009b95567628a2f7c709d0"
+  },
+  "event-s29.pt": {
+    "path": "checkpoints/29/E.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "27307b286109c95f1b88184b94d95bdb1f2db694e6c1b5c2ab7e21737b0172ed",
+    "source_sha256": "e73a58bd510e7813891dde148f9f7d702da961d8096adc1a6a73c2def754fe02"
+  },
+  "point-s29.pt": {
+    "path": "checkpoints/29/P.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "a3b154a90fffbe0ecb4277aebf4aec86402ec5e0ca55c438ced1357d224c61ca",
+    "source_sha256": "bc0357c60930406f92de90dfcf44ad8e262b189574e65a7888701277e31e2471"
+  },
+  "pushwm-s41.pt": {
+    "path": "checkpoints/41/C.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "ee79bdf5e30cf6891912de43cfcaf70a37ef0afc6c68e5c607e3b07ff5d82139",
+    "source_sha256": "0f4966269bda1452c708d9704fbc8b04509de6a2688888e51961dd4d6d1003b8"
+  },
+  "proposal-s41.pt": {
+    "path": "checkpoints/41/prior.pt",
+    "category": "ablation",
+    "size": 775792,
+    "sha256": "5e9de430464f716b7b24e8d86d899e2bd45a040aaa4157bd14fa30af0fadaa6e",
+    "source_sha256": "e899de7d8aae45d9a5cd7c121ea670d1f61011c7bc7e8f401650fd16f3e0feb9"
+  },
+  "plain-s41.pt": {
+    "path": "checkpoints/41/A.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "8c3cdf810a1fca4e99e1a6660d6f64c5118f48cf83f043eae7052a659c52c0b0",
+    "source_sha256": "a802e338a7ba7072935e518d14be7562940459442bc611393c0c20d68ee28f77"
+  },
+  "event-s41.pt": {
+    "path": "checkpoints/41/E.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "1e9c9248bfb38920ac5d6f214d1d18f4ce037a45f356c23f0f6aad6ef0b2341b",
+    "source_sha256": "a3c6f9939d4a59a01c3d318ad60baa38073cb5e1730571a481078d55c0209bac"
+  },
+  "point-s41.pt": {
+    "path": "checkpoints/41/P.pt",
+    "category": "ablation",
+    "size": 80521544,
+    "sha256": "950b2b5bd113fe2be6d7b9b7a1557bede4b0a0b5eb879eee0f5c82e36275ad6c",
+    "source_sha256": "d777ae28b671a6478fb7679019f513515d0e62f2110f8b4d80dc38ef1cf5ec99"
+  },
+  "probes.pt": {
+    "path": "checkpoints/probes.pt",
+    "category": "probe",
+    "size": 10296185,
+    "sha256": "d143e3c8585dbce47aaf9b6b02168d8e6cd2dd16df11431b14fdc10aed5888d5",
+    "source_sha256": "399961e707fc0d9b2c02e63e12005e0a3d2c52f108d87d95d45e9f2c23d9c2a9"
+  },
+  "dinov2_vits14_pretrain.pth": {
+    "path": "weights/hub/checkpoints/dinov2_vits14_pretrain.pth",
+    "category": "main",
+    "size": 88283115,
+    "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+  },
+  "dino-wm-pusht.zip": {
+    "path": "weights/pusht_official_e909f0ce.pth",
+    "category": "main",
+    "size": 80498906,
+    "sha256": "0a5f63fce4f96901b76dd52cb7026d11e09640a4987832ca69d9e47898c2b391",
+    "source_sha256": "e909f0cec958fc0b49a79f2e85730ae6b5f83dee61a224705f91883eb3bb74c5"
+  },
+  "pusht-val.zip": {
+    "path": "repo/data",
+    "category": "val",
+    "size": 90965,
+    "sha256": "a8d9337a970115a20c3fda73155fe6a9a980986937a5ed286b02f35c618310a7",
+    "source_sha256": "442f5dee246edf670964ed7bdecd248683cd6d00580fa0e4d458abb53f92da08",
+    "members": 4
+  },
+  "pusht-train-states.zip": {
+    "path": "repo/data",
+    "category": "train",
+    "size": 59544965,
+    "sha256": "20a142773311987398c32536503f72d78acdeee5ba263df218966a48b1769e32",
+    "source_sha256": "442f5dee246edf670964ed7bdecd248683cd6d00580fa0e4d458abb53f92da08",
+    "members": 1
+  },
+  "pusht-train-velocities.zip": {
+    "path": "repo/data",
+    "category": "train",
+    "size": 35823422,
+    "sha256": "b18cad5bd5220edbce82f603dbb4ce7dfc24696ab0d7a4d7810d0787333cffeb",
+    "source_sha256": "442f5dee246edf670964ed7bdecd248683cd6d00580fa0e4d458abb53f92da08",
+    "members": 1
+  },
+  "pusht-train-rel_actions.zip": {
+    "path": "repo/data",
+    "category": "train",
+    "size": 36154742,
+    "sha256": "c6b758f47002be8999641e3a9150bda75fc15bdae5e65ff5fe0e663d222a7647",
+    "source_sha256": "442f5dee246edf670964ed7bdecd248683cd6d00580fa0e4d458abb53f92da08",
+    "members": 1
+  },
+  "pusht-train-videos-1.zip": {
+    "path": "repo/data",
+    "category": "train",
+    "size": 50438676,
+    "sha256": "2911a6c4e167a56693eb42056d5857393c65e906e3a3036548666ec40755589f",
+    "source_sha256": "442f5dee246edf670964ed7bdecd248683cd6d00580fa0e4d458abb53f92da08",
+    "members": 440
+  },
+  "pusht-train-videos-2.zip": {
+    "path": "repo/data",
+    "category": "train",
+    "size": 50380751,
+    "sha256": "7a6418fc50d9134c2e348df28dd83595821354af4be43a87ba113b8e6a8821a9",
+    "source_sha256": "442f5dee246edf670964ed7bdecd248683cd6d00580fa0e4d458abb53f92da08",
+    "members": 440
+  }
+}

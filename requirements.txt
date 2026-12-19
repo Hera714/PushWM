@@ -1,0 +1,16 @@
+# Install the matching torch and torchvision wheels for your GPU first.
+torch>=2.6
+torchvision>=0.21
+numpy==2.2.6
+pygame==2.6.1
+pymunk==6.8.0
+gym==0.23.1
+decord==0.6.0
+opencv-python-headless==4.10.0.84
+scikit-image==0.24.0
+einops>=0.8,<0.9
+shapely>=2.0,<3
+Pillow>=10,<12
+matplotlib>=3.8,<3.11
+omegaconf>=2.3,<2.4
+psutil>=5.9

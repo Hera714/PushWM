@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1740" viewBox="0 0 1200 1740" role="img" aria-labelledby="title desc">
+<title id="title">PushWM · Push-T 动作条件隐空间世界模型</title>
+<desc id="desc">当前和目标观测经共享编码后，由视觉候选器初始化第一次规划的八条动作序列。DINO-WM 按动作递推隐状态并计算终点代价，CEM 搜索三代后只执行最优序列的前五步。下半图展示仅在训练时使用的接触监督。</desc>
+<rect x="0" y="0" width="1200" height="1740" rx="0" fill="#F6F9FA" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1200" height="136" rx="0" fill="#102D43" stroke="none" stroke-width="2"/>
+<text x="57" y="58" font-family="Microsoft YaHei" font-size="38" font-weight="bold" text-anchor="start" fill="#FFFFFF">PushWM   /   用隐空间预测选择推送动作</text>
+<text x="59" y="104" font-family="Microsoft YaHei" font-size="22" font-weight="normal" text-anchor="start" fill="#BBD6E3">Push-T     ·     DINO-WM 动力学     /     视觉候选     /     接触辅助监督</text>
+<path transform="translate(966 46) rotate(-18)" d="M-28 -22 H28 V-8 H7 V31 H-7 V-8 H-28 Z" fill="#7FE1CF" opacity="0.42"/>
+<path transform="translate(1034 56) rotate(0)" d="M-28 -22 H28 V-8 H7 V31 H-7 V-8 H-28 Z" fill="#7FE1CF" opacity="0.7"/>
+<path transform="translate(1106 71) rotate(24)" d="M-28 -22 H28 V-8 H7 V31 H-7 V-8 H-28 Z" fill="#7FE1CF" opacity="1"/>
+<rect x="60" y="160" width="50" height="36" rx="9" fill="#007C72" stroke="none" stroke-width="2"/>
+<text x="85" y="186" font-family="Microsoft YaHei" font-size="21" font-weight="bold" text-anchor="middle" fill="#FFFFFF">01</text>
+<text x="125" y="187" font-family="Microsoft YaHei" font-size="27" font-weight="bold" text-anchor="start" fill="#102D43">在线规划与环境闭环</text>
+<text x="1139" y="186" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="end" fill="#496375">实线表示数据流    ·    虚线表示下一轮重新观测</text>
+<rect x="60" y="222" width="480" height="120" rx="16" fill="#FFFFFF" stroke="#C7D4DC" stroke-width="2"/>
+<rect x="80" y="237" width="98" height="90" rx="10" fill="#EEF3F5" stroke="none" stroke-width="2"/>
+<path transform="translate(128 282) rotate(-18)" d="M-27 -23 H27 V-9 H7 V30 H-7 V-9 H-27 Z" fill="#007C72"/>
+<circle cx="96" cy="298" r="9" fill="#D16A26"/>
+<text x="199" y="271" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="start" fill="#102D43">当前观测  ·  RGB</text>
+<text x="199" y="311" font-family="Microsoft YaHei" font-size="21" font-weight="normal" text-anchor="start" fill="#375367">当前推杆位置、速度</text>
+<path d="M300 342V384" fill="none" stroke="#007C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(300 389) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#007C72"/>
+<rect x="660" y="222" width="480" height="120" rx="16" fill="#FFFFFF" stroke="#C7D4DC" stroke-width="2"/>
+<rect x="680" y="237" width="98" height="90" rx="10" fill="#EEF3F5" stroke="none" stroke-width="2"/>
+<path transform="translate(728 282) rotate(20)" d="M-27 -23 H27 V-9 H7 V30 H-7 V-9 H-27 Z" fill="#1759A1"/>
+<circle cx="760" cy="306" r="9" fill="#D16A26"/>
+<text x="799" y="271" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="start" fill="#102D43">目标观测  ·  RGB</text>
+<text x="799" y="311" font-family="Microsoft YaHei" font-size="21" font-weight="normal" text-anchor="start" fill="#375367">目标推杆位置、速度</text>
+<path d="M900 342V384" fill="none" stroke="#1759A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(900 389) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#1759A1"/>
+<rect x="60" y="390" width="1080" height="104" rx="16" fill="#FFFFFF" stroke="#ABC0D0" stroke-width="2"/>
+<rect x="87" y="411" width="13" height="13" rx="2" fill="#007C72" stroke="none" stroke-width="2"/>
+<rect x="87" y="427" width="13" height="13" rx="2" fill="#1759A1" stroke="none" stroke-width="2"/>
+<rect x="87" y="443" width="13" height="13" rx="2" fill="#BBD5DC" stroke="none" stroke-width="2"/>
+<rect x="87" y="459" width="13" height="13" rx="2" fill="#5A9CAB" stroke="none" stroke-width="2"/>
+<rect x="103" y="411" width="13" height="13" rx="2" fill="#1759A1" stroke="none" stroke-width="2"/>
+<rect x="103" y="427" width="13" height="13" rx="2" fill="#BBD5DC" stroke="none" stroke-width="2"/>
+<rect x="103" y="443" width="13" height="13" rx="2" fill="#007C72" stroke="none" stroke-width="2"/>
+<rect x="103" y="459" width="13" height="13" rx="2" fill="#1759A1" stroke="none" stroke-width="2"/>
+<rect x="119" y="411" width="13" height="13" rx="2" fill="#BBD5DC" stroke="none" stroke-width="2"/>
+<rect x="119" y="427" width="13" height="13" rx="2" fill="#007C72" stroke="none" stroke-width="2"/>
+<rect x="119" y="443" width="13" height="13" rx="2" fill="#BBD5DC" stroke="none" stroke-width="2"/>
+<rect x="119" y="459" width="13" height="13" rx="2" fill="#007C72" stroke="none" stroke-width="2"/>
+<rect x="135" y="411" width="13" height="13" rx="2" fill="#5A9CAB" stroke="none" stroke-width="2"/>
+<rect x="135" y="427" width="13" height="13" rx="2" fill="#1759A1" stroke="none" stroke-width="2"/>
+<rect x="135" y="443" width="13" height="13" rx="2" fill="#007C72" stroke="none" stroke-width="2"/>
+<rect x="135" y="459" width="13" height="13" rx="2" fill="#BBD5DC" stroke="none" stroke-width="2"/>
+<text x="171" y="433" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="start" fill="#102D43">共享的冻结 DINOv2</text>
+<text x="171" y="469" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start" fill="#375367">每图 196 个图像块，每块 384 维</text>
+<path d="M614 414V470" fill="none" stroke="#CCD8DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="650" y="433" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="start" fill="#102D43">推杆状态编码</text>
+<text x="650" y="469" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start" fill="#375367">归一化 4 维读数，映射到 10 维</text>
+<path d="M207 494V555" fill="none" stroke="#007C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(207 560) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#007C72"/>
+<text x="222" y="533" font-family="Microsoft YaHei" font-size="17" font-weight="bold" text-anchor="start" fill="#007C72">视觉特征与推杆读数</text>
+<path d="M605 494V555" fill="none" stroke="#1759A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(605 560) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#1759A1"/>
+<text x="620" y="533" font-family="Microsoft YaHei" font-size="17" font-weight="bold" text-anchor="start" fill="#1759A1">当前隐状态</text>
+<path d="M999 494V555" fill="none" stroke="#4A677D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(999 560) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#4A677D"/>
+<text x="1014" y="533" font-family="Microsoft YaHei" font-size="17" font-weight="bold" text-anchor="start" fill="#4A677D">目标隐状态</text>
+<rect x="60" y="562" width="295" height="145" rx="14" fill="#E2F5F0" stroke="#74BFB2" stroke-width="2"/>
+<text x="207" y="602" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="middle" fill="#007C72">视觉候选器 V</text>
+<text x="207" y="641" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">屏蔽目标推杆速度</text>
+<text x="207" y="676" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">预测三段二维动作</text>
+<rect x="445" y="562" width="320" height="145" rx="14" fill="#E5F0FC" stroke="#8EB8E0" stroke-width="2"/>
+<text x="605" y="602" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="middle" fill="#1759A1">动力学预测器 F</text>
+<text x="605" y="641" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">给定候选动作，逐段</text>
+<text x="605" y="676" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">递推视觉与推杆特征</text>
+<rect x="857" y="562" width="283" height="145" rx="14" fill="#FFFFFF" stroke="#BFCFD9" stroke-width="2"/>
+<text x="999" y="602" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="middle" fill="#102D43">目标特征</text>
+<text x="999" y="641" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">目标画面编码</text>
+<text x="999" y="676" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">目标推杆编码</text>
+<path d="M207 707V772" fill="none" stroke="#007C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(207 777) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#007C72"/>
+<text x="221" y="750" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="start" fill="#007C72">仅首轮首代 8 条</text>
+<path d="M605 707V772" fill="none" stroke="#1759A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(605 777) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#1759A1"/>
+<text x="620" y="750" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="start" fill="#1759A1">预测终点</text>
+<path d="M999 707V772" fill="none" stroke="#4A677D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(999 777) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#4A677D"/>
+<rect x="60" y="779" width="295" height="147" rx="14" fill="#FFFFFF" stroke="#74BFB2" stroke-width="2"/>
+<text x="207" y="819" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="middle" fill="#007C72">CEM 搜索</text>
+<text x="207" y="857" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">每代 16 条，保留 4 条</text>
+<text x="207" y="892" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">迭代 3 代，共 48 条</text>
+<path d="M355 808 H398 V624 H439" fill="none" stroke="#007C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(445 624) rotate(0)" d="M0 0 L-13 -7 L-13 7 Z" fill="#007C72"/>
+<text x="409" y="666" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="start" fill="#007C72">候</text>
+<text x="409" y="690" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="start" fill="#007C72">选</text>
+<text x="409" y="714" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="start" fill="#007C72">动</text>
+<text x="409" y="738" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="start" fill="#007C72">作</text>
+<rect x="445" y="779" width="695" height="147" rx="14" fill="#FFFFFF" stroke="#8EB8E0" stroke-width="2"/>
+<text x="475" y="819" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="start" fill="#1759A1">隐空间终点代价</text>
+<text x="475" y="857" font-family="Microsoft YaHei" font-size="21" font-weight="normal" text-anchor="start" fill="#375367">视觉特征 MSE  +  首个图像块的推杆特征 MSE</text>
+<text x="475" y="893" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start" fill="#375367">用低代价候选更新采样分布，最后从三代中选最优解</text>
+<path d="M445 886 H361" fill="none" stroke="#1759A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(355 886) rotate(180)" d="M0 0 L-13 -7 L-13 7 Z" fill="#1759A1"/>
+<text x="400" y="872" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="middle" fill="#1759A1">代价</text>
+<path d="M207 926V978" fill="none" stroke="#007C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(207 983) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#007C72"/>
+<text x="221" y="962" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="start" fill="#007C72">最优动作序列</text>
+<rect x="60" y="985" width="1080" height="97" rx="14" fill="#102D43" stroke="none" stroke-width="2"/>
+<text x="89" y="1026" font-family="Microsoft YaHei" font-size="25" font-weight="bold" text-anchor="start" fill="#FFFFFF">只执行首段 5 步</text>
+<text x="89" y="1060" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" fill="#BBD6E3">重新观察，再次规划</text>
+<path d="M373 1008 V1059" fill="none" stroke="#537183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="409" y="1025" font-family="Microsoft YaHei" font-size="22" font-weight="bold" text-anchor="start" fill="#FFFFFF">前三次向前预测 15、10、5 步，均瞄准第 15 步</text>
+<text x="409" y="1060" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start" fill="#BBD6E3">之后恢复 15 步时域。联合达标即停，最多执行 50 步。</text>
+<path d="M60 1033 H28 V282 H54" fill="none" stroke="#007C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8"/>
+<path transform="translate(60 282) rotate(0)" d="M0 0 L-13 -7 L-13 7 Z" fill="#007C72"/>
+<path d="M60 1122 H1140" fill="none" stroke="#C9D6DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="60" y="1149" width="50" height="36" rx="9" fill="#7A488E" stroke="none" stroke-width="2"/>
+<text x="85" y="1175" font-family="Microsoft YaHei" font-size="21" font-weight="bold" text-anchor="middle" fill="#FFFFFF">02</text>
+<text x="125" y="1176" font-family="Microsoft YaHei" font-size="27" font-weight="bold" text-anchor="start" fill="#102D43">训练时给预测特征加入接触监督</text>
+<text x="1139" y="1175" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="end" fill="#7A488E">辅助头仅在训练中保留</text>
+<rect x="60" y="1216" width="295" height="157" rx="14" fill="#FFFFFF" stroke="#BFCFD9" stroke-width="2"/>
+<text x="207" y="1257" font-family="Microsoft YaHei" font-size="24" font-weight="bold" text-anchor="middle" fill="#102D43">未来观测</text>
+<text x="207" y="1294" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">冻结视觉编码</text>
+<text x="207" y="1328" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">及推杆编码</text>
+<text x="207" y="1356" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="middle" fill="#496375">停止目标分支梯度</text>
+<rect x="445" y="1216" width="320" height="157" rx="14" fill="#E5F0FC" stroke="#8EB8E0" stroke-width="2"/>
+<text x="605" y="1257" font-family="Microsoft YaHei" font-size="24" font-weight="bold" text-anchor="middle" fill="#1759A1">同一预测器 F</text>
+<text x="605" y="1295" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">初始观测和三段动作</text>
+<text x="605" y="1328" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">递推到第 5、10、15 步</text>
+<text x="605" y="1356" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="middle" fill="#496375">中途不输入未来图像</text>
+<path d="M765 1297 H851" fill="none" stroke="#7A488E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(857 1297) rotate(0)" d="M0 0 L-13 -7 L-13 7 Z" fill="#7A488E"/>
+<rect x="857" y="1216" width="283" height="157" rx="14" fill="#F3ECF8" stroke="#C5ACD7" stroke-width="2"/>
+<text x="999" y="1257" font-family="Microsoft YaHei" font-size="24" font-weight="bold" text-anchor="middle" fill="#7A488E">接触辅助头</text>
+<text x="999" y="1295" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">前段视觉特征与差分</text>
+<text x="999" y="1328" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="middle" fill="#375367">注意力和最大池化</text>
+<text x="999" y="1356" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="middle" fill="#496375">预测接触事件与位置</text>
+<path d="M207 1373V1440" fill="none" stroke="#4A677D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(207 1445) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#4A677D"/>
+<text x="222" y="1417" font-family="Microsoft YaHei" font-size="18" font-weight="bold" text-anchor="start" fill="#496375">编码目标</text>
+<path d="M605 1373 V1404 H479 V1440" fill="none" stroke="#1759A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(479 1445) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#1759A1"/>
+<path d="M999 1373V1440" fill="none" stroke="#7A488E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(999 1445) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#7A488E"/>
+<rect x="60" y="1447" width="504" height="131" rx="14" fill="#FFFFFF" stroke="#8EB8E0" stroke-width="2"/>
+<text x="86" y="1486" font-family="Microsoft YaHei" font-size="24" font-weight="bold" text-anchor="start" fill="#1759A1">隐状态预测损失</text>
+<text x="86" y="1522" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start" fill="#375367">三个时刻，全部图像块的 394 维 MSE</text>
+<text x="86" y="1555" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" fill="#375367">自生成轨迹与原始数据窗口均参与</text>
+<rect x="623" y="1447" width="517" height="131" rx="14" fill="#FFFFFF" stroke="#C5ACD7" stroke-width="2"/>
+<text x="650" y="1486" font-family="Microsoft YaHei" font-size="24" font-weight="bold" text-anchor="start" fill="#7A488E">接触事件与首触点损失</text>
+<text x="650" y="1522" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start" fill="#375367">仿真标签监督分类，仅可靠首触点做回归</text>
+<text x="650" y="1555" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" fill="#375367">持续接触或多点接触只参与分类</text>
+<path d="M311 1578V1615" fill="none" stroke="#1759A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(311 1620) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#1759A1"/>
+<path d="M882 1578V1615" fill="none" stroke="#7A488E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(882 1620) rotate(90)" d="M0 0 L-13 -7 L-13 7 Z" fill="#7A488E"/>
+<rect x="60" y="1622" width="1080" height="92" rx="14" fill="#EDE7F4" stroke="none" stroke-width="2"/>
+<text x="600" y="1660" font-family="Microsoft YaHei" font-size="23" font-weight="bold" text-anchor="middle" fill="#7A488E">总损失  =  隐状态 MSE  +  0.025 × 接触 BCE  +  0.05 × 首触点 Smooth L1</text>
+<text x="600" y="1695" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="middle" fill="#375367">梯度更新动力学预测器。视觉候选器单独学习动作标签，在线规划无需接触真值。</text>
+</svg>
