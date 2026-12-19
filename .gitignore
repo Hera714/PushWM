@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+.env
+.venv/
+work/
+*.pt
+*.pth
+*.zip
+.pytest_cache/
+.ruff_cache/
+*.log
+.DS_Store
+.idea/
+.vscode/
