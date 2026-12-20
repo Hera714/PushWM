@@ -6,9 +6,11 @@
 
 [看方法图](#模型怎样选动作) · [训练](docs/training.md) · [闭环评测](docs/evaluation.md) · [结果复算](docs/results.md) · [表征读出](docs/probes.md) · [下载权重与数据](https://github.com/Hera714/PushWM/releases/tag/v1.0.0)
 
-[![同一推送任务的第 15 步。左侧 DINO-WM 仍在调整，右侧 PushWM 已达标。虚线表示目标。](docs/assets/replay.png)](docs/assets/replay.html)
+[![三组闭环同步回放。左侧 DINO-WM，右侧 PushWM。上排对比物块朝向，中排对比推杆位置，下排对比达标步数。](docs/assets/planning-replay.gif)](docs/assets/planning-replay.gif)
 
-克隆后用浏览器打开 [docs/assets/replay.html](docs/assets/replay.html)，可离线逐帧查看 36 对真实执行记录。画面按仿真状态重绘，支持筛选两者都成功、只有一方成功和都失败的任务。上图是其中一题。
+每行从相同初态出发，虚线标出目标，达标后画面停在最后一步。**上排看物块朝向，中排看推杆位置**，这两组 PushWM 均在第 15 步达标，DINO-WM 到第 50 步仍未达标。下排两者都成功，DINO-WM 用了 **40 步**，PushWM 用了 **15 步**。
+
+动图按仿真记录逐步绘制。上排选自原始验证窗口，中、下排选自独立仿真测试集。下载 [离线回放页](docs/assets/replay.html) 后用浏览器打开，可逐帧查看 36 组对照，包括仅 DINO-WM 成功和双方都未达标的样本。
 
 ## 模型怎样选动作
 
