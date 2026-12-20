@@ -4,13 +4,17 @@
 
 在 500 个新仿真初态上，使用相同数量的搜索候选和相同的执行步数上限，完整方法将 DINO-WM 基线的联合成功率从 **82.33% 提高到 93.00%**，平均执行步数从 **27.99 降到 17.30**。消融显示，视觉候选器贡献了其中较大的一部分。
 
-[看方法图](docs/method.md) · [训练](docs/training.md) · [闭环评测](docs/evaluation.md) · [结果复算](docs/results.md) · [表征读出](docs/probes.md) · [下载权重与数据](https://github.com/Hera714/PushWM/releases/tag/v1.0.0)
+[看方法图](#模型怎样选动作) · [训练](docs/training.md) · [闭环评测](docs/evaluation.md) · [结果复算](docs/results.md) · [表征读出](docs/probes.md) · [下载权重与数据](https://github.com/Hera714/PushWM/releases/tag/v1.0.0)
 
 [![同一推送任务的第 15 步。左侧 DINO-WM 仍在调整，右侧 PushWM 已达标。虚线表示目标。](docs/assets/replay.png)](docs/assets/replay.html)
 
 克隆后用浏览器打开 [docs/assets/replay.html](docs/assets/replay.html)，可离线逐帧查看 36 对真实执行记录。画面按仿真状态重绘，支持筛选两者都成功、只有一方成功和都失败的任务。上图是其中一题。
 
 ## 模型怎样选动作
+
+[![DINO-WM（上）与 PushWM（下）的在线规划架构对比](docs/assets/architecture-comparison.png)](docs/assets/architecture-comparison.png)
+
+上图引自 [DINO-WM 原论文](https://arxiv.org/abs/2411.04983)。下图展示 PushWM 如何用视觉候选器初始化动作搜索。
 
 1. **看当前和目标。** 冻结的 DINOv2 把每张图编码为 196 个视觉特征，推杆的位置和速度单独编码。控制器看不到物块的真实位姿、接触点或参考动作。
 2. **提出推法。** 首次搜索时，视觉候选器根据两张图和推杆读数提出 1 条中心方案和 7 条扰动方案，另留 8 条常规采样方案。

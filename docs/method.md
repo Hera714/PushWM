@@ -6,7 +6,9 @@
 
 **PushWM 用视觉候选器提出动作，用 DINO-WM 预测每条动作的后果，再选择最接近目标的一条。** 训练时，让预测特征额外保留“是否碰到”和“最先碰到哪里”的信息。部署时移除接触头，物块的真实坐标、角度和接触信息都留在仿真器一侧。
 
-![输入、候选动作、预测与闭环执行](assets/architecture.svg)
+[![DINO-WM（上）与 PushWM（下）的在线规划架构对比](assets/architecture-comparison.png)](assets/architecture-comparison.png)
+
+上图引自 [DINO-WM 原论文](https://arxiv.org/abs/2411.04983)。PushWM 的训练与闭环执行细节见[完整数据流图](assets/architecture.svg)。
 
 ## 一次决策里发生了什么
 
